@@ -1,0 +1,841 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en-US" lang="en-US" class="no-js" dir="ltr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Apple</title>
+<meta name="Description" content="Discover the innovative world of Apple and shop everything iPhone, iPad, Apple Watch, Mac, and Apple TV, plus explore accessories, entertainment, and expert device support." />
+<style>
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: "SF Pro Display", "SF Pro Text", "Helvetica Neue", "Helvetica", "Arial", sans-serif;
+  -webkit-font-smoothing: antialiased; background: #fff; color: #1d1d1f;
+  --globalnav-height: 44px;
+  --hero-content-height: 580px;
+  --promo-content-height: 580px;
+}
+@media (min-width: 1069px) and (min-height: 776px) { :root { --hero-content-height: 692px; } }
+@media (min-width: 735px) and (max-width: 1068px) and (min-height: 734px) { :root { --hero-content-height: 650px; } }
+a { text-decoration: none; }
+.visuallyhidden { position: absolute; clip-path: inset(1px); overflow: hidden; width: 1px; height: 1px; }
+
+/* ===== NAV ===== */
+#globalnav {
+  position: fixed; top: 0; left: 0; right: 0; z-index: 9999;
+  height: var(--globalnav-height);
+  background: rgba(0,0,0,.92);
+  backdrop-filter: saturate(180%) blur(20px);
+  -webkit-backdrop-filter: saturate(180%) blur(20px);
+}
+.globalnav-content { max-width: 1024px; margin: 0 auto; padding: 0 22px; height: 100%; }
+.globalnav-list {
+  list-style: none; display: flex; align-items: center; justify-content: space-between;
+  height: 100%;
+}
+.globalnav-item a { color: rgba(255,255,255,.8); font-size: 12px; font-weight: 400; padding: 0 10px; white-space: nowrap; transition: color .2s; }
+.globalnav-item a:hover { color: #fff; text-decoration: none; }
+.globalnav-link-apple svg, .globalnav-link-search svg { display: block; }
+
+/* ===== MAIN ===== */
+main { max-width: 2560px; margin: 0 auto; padding-top: var(--globalnav-height); }
+
+/* ===== SECTION ===== */
+.section { display: grid; grid-template-columns: 1fr; gap: 12px; text-align: center; margin-bottom: 12px; }
+
+/* ===== TILE WRAPPER ===== */
+.tile-wrapper {
+  display: flex; justify-content: center; position: relative; width: 100%;
+  min-height: var(--hero-content-height); box-sizing: border-box;
+  background-color: #f5f5f7; overflow: clip; padding: 48px 0 56px;
+}
+@media (max-width: 1068px) { .tile-wrapper { padding: 54px 0 61px; } }
+@media (max-width: 734px) { .tile-wrapper { padding: 39px 0 43px; } }
+@media (min-width: 1069px) and (min-height: 776px) { .tile-wrapper { padding: 56px 0 63px; } }
+@media (min-width: 735px) and (max-width: 1068px) and (min-height: 734px) { .tile-wrapper { padding: 61px 0 69px; } }
+.tile-wrapper.theme-dark { background-color: #000; }
+.tile-link {
+  position: absolute; top: 0; left: 0; width: 100%; height: 100%;
+  z-index: 3; text-decoration: none;
+}
+.tile-content { display: flex; flex-direction: column; align-items: center; position: relative; z-index: 2; }
+.tile-content.content-bottom { justify-content: flex-end; }
+.tile-content.content-bottom + .tile-image-wrapper { top: 0; bottom: auto; }
+.tile-copy-wrapper { position: relative; pointer-events: none; z-index: 2; }
+.tile-headline { margin: 0 auto; font-size: 56px; line-height: 1.07143; font-weight: 600; letter-spacing: -.005em; }
+.theme-dark .tile-headline { color: #f5f5f7; }
+.tile-headline.logo-image { margin-top: 5px; margin-bottom: -5px; }
+@media (max-width: 734px) { .logo-image { margin-top: 4px; } }
+.tile-headline:has(.visuallyhidden:only-child),
+.tile-subhead:has(.visuallyhidden:only-child) { height: 49px; }
+@media (max-width: 1068px) {
+  .tile-headline:has(.visuallyhidden:only-child),
+  .tile-subhead:has(.visuallyhidden:only-child) { height: 41px; }
+}
+.tile-subhead { font-size: 28px; line-height: 1.14286; font-weight: 400; letter-spacing: .004em; margin-top: 6px; color: #1d1d1f; }
+@media (max-width: 1068px) { .tile-subhead { margin-top: 4px; } }
+.theme-dark .tile-subhead { color: #86868b; }
+.tile-ctas { display: grid; justify-content: center; column-gap: 17px; margin-top: 17px; z-index: 3; }
+@media (max-width: 1068px) { .tile-ctas { margin-top: 16px; } }
+@media (max-width: 734px) { .tile-ctas { column-gap: 14px; margin-top: 11px; } }
+.tile-ctas:has(:nth-child(2)) { grid-template-columns: min-content min-content; column-gap: 17px; }
+@media (max-width: 734px) { .tile-ctas:has(:nth-child(2)) { column-gap: 14px; } }
+.button {
+  display: inline-block; border-radius: 980px; border: 1px solid transparent;
+  padding: 12px 22px; font-size: 17px; line-height: 1.17648; font-weight: 400;
+  letter-spacing: -.022em; text-align: center; white-space: nowrap; cursor: pointer;
+  background: #0071e3; color: #fff; min-width: 70px; z-index: 4;
+}
+.button:hover { background: #0076df; text-decoration: none; }
+.button-secondary { background: transparent; color: #06c; border-color: #06c; }
+.button-secondary:hover { background: #0076df; color: #fff; border-color: transparent; }
+.button-neutral { background: #1d1d1f; color: #fff; }
+.button-neutral:hover { background: #272729; }
+.button-secondary-neutral { background: transparent; color: #1d1d1f; border-color: #1d1d1f; }
+.button-secondary-neutral:hover { background: #272729; color: #fff; border-color: transparent; }
+.theme-dark .button { background: #fff; color: #1d1d1f; border-color: #fff; }
+.theme-dark .button:hover { background: #fff; color: #1d1d1f; border-color: #fff; }
+.theme-dark .button-secondary { background: transparent; color: #2997ff; border-color: #2997ff; }
+.theme-dark .button-secondary:hover { background: #2997ff; color: #fff; border-color: transparent; }
+.theme-dark .button-neutral { background: #f5f5f7; color: #1d1d1f; }
+.theme-dark .button-neutral:hover { background: #fff; color: #1d1d1f; }
+.theme-dark .button-secondary-neutral { background: transparent; color: #f5f5f7; border-color: #f5f5f7; }
+.theme-dark .button-secondary-neutral:hover { background: #fff; color: #1d1d1f; }
+.button-blur { backdrop-filter: blur(20px) saturate(80%); -webkit-backdrop-filter: blur(20px) saturate(80%); }
+.tile-image-wrapper { position: absolute; bottom: 0; width: 100%; height: var(--hero-content-height); }
+.tile-image-wrapper picture { display: block; width: 100%; height: 100%; }
+.tile-image-wrapper img { position: absolute; bottom: 0; left: 50%; transform: translateX(-50%); height: 100%; width: auto; }
+
+/* ===== HERO ===== */
+.section-hero .tile-headline { font-size: 56px; }
+.section-hero .tile-subhead { font-size: 28px; }
+
+/* ===== PROMO ===== */
+.section-promo { box-sizing: border-box; padding: 0 12px; padding-left: max(12px, env(safe-area-inset-left) - 12px); padding-right: max(12px, env(safe-area-inset-right) - 12px); }
+@media (max-width: 734px) { .section-promo { padding: 0; } }
+.section-promo.section { grid-template-columns: 1fr 1fr; }
+@media (max-width: 734px) { .section-promo.section { grid-template-columns: 1fr; } }
+.section-promo .tile-wrapper { min-height: var(--promo-content-height); }
+@media (min-width: 1069px) { .section-promo .tile-wrapper { padding: 53px 0 60px; } }
+@media (min-width: 735px) and (max-width: 1068px) { .section-promo .tile-wrapper { padding: 44px 0 48px; } }
+.section-promo .tile-headline { font-size: 40px; line-height: 1.1; font-weight: 600; letter-spacing: 0; }
+@media (max-width: 1068px) { .section-promo .tile-headline { font-size: 32px; line-height: 1.125; letter-spacing: .002em; } }
+.section-promo .tile-subhead { font-size: 21px; line-height: 1.19048; font-weight: 400; letter-spacing: .011em; margin-top: 3px; }
+@media (max-width: 1068px) { .section-promo .tile-subhead { font-size: 19px; line-height: 1.21053; letter-spacing: .012em; margin-top: 4px; } }
+.section-promo .tile-ctas { column-gap: 14px; }
+@media (min-width: 735px) { .section-promo .tile-ctas { margin-top: 12px; } }
+.section-promo .logo-image { margin-top: 4px; }
+.section-promo .tile-image-wrapper { height: var(--promo-content-height); }
+.section-promo .footnote { font-size: 12px; vertical-align: super; line-height: 0; }
+
+/* ===== GALLERY ===== */
+.section-endless-entertainment-gallery { padding: 80px 0; background: #f5f5f7; overflow: hidden; }
+.media-gallery-headline-container { text-align: center; margin-bottom: 40px; }
+.media-gallery-headline { font-size: 56px; font-weight: 600; letter-spacing: -.005em; }
+
+/* TV Gallery */
+.tv-media-gallery { max-width: 2560px; margin: 0 auto; }
+.media-gallery-item-container { list-style: none; display: flex; gap: 16px; padding: 0 20px 20px; overflow-x: auto; scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; }
+.media-gallery-item { flex: 0 0 300px; scroll-snap-align: start; border-radius: 20px; overflow: hidden; position: relative; min-height: 400px; }
+.media-gallery-wrapper-link { display: block; position: relative; width: 100%; height: 100%; min-height: 400px; border-radius: 20px; overflow: hidden; text-decoration: none; }
+.media-gallery-bg-wrapper { position: absolute; top: 0; left: 0; width: 100%; height: 100%; }
+.media-gallery-bg-wrapper img { width: 100%; height: 100%; object-fit: cover; }
+.media-gallery-contents { position: relative; z-index: 2; display: flex; flex-direction: column; justify-content: space-between; height: 100%; min-height: 400px; padding: 30px; }
+.media-gallery-top-content { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; }
+.tv-gallery-atvplus-logo img { height: 24px; width: auto; }
+.tv-gallery-media-logo img { max-height: 40px; width: auto; }
+.media-gallery-bottom-content { display: flex; flex-direction: column; align-items: flex-start; gap: 8px; }
+.media-gallery-button { pointer-events: none; }
+.media-gallery-genre { display: block; font-size: 12px; font-weight: 500; text-transform: uppercase; letter-spacing: .04em; color: #f5f5f7; margin-bottom: 4px; }
+.media-gallery-longnote { font-size: 14px; line-height: 1.4; color: #f5f5f7; max-width: 240px; }
+
+/* FAM Gallery */
+.fam-media-gallery { background: #f5f5f7; padding: 40px 0 60px; }
+.fam-media-gallery .media-gallery-item { flex: 0 0 280px; }
+.fam-card { background: #fff; border-radius: 20px; padding: 30px 20px; min-height: 360px; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; box-shadow: 0 2px 10px rgba(0,0,0,.04); }
+.fam-card .brand-icon { width: 48px; height: 48px; border-radius: 12px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 10px; color: #fff; margin-bottom: 16px; }
+.fam-card h3 { font-size: 22px; font-weight: 600; margin-bottom: 6px; }
+.fam-card p { font-size: 14px; color: #86868b; line-height: 1.4; margin-bottom: 12px; }
+.fam-card .fam-cta { color: #06c; font-size: 15px; font-weight: 500; }
+.fam-card .fam-cta:hover { text-decoration: underline; }
+
+/* ===== FOOTER ===== */
+#ac-globalfooter { background: #f5f5f7; color: #6e6e73; font-size: 12px; }
+.ac-gf-content { max-width: 1024px; margin: 0 auto; padding: 0 22px; }
+.ac-gf-shop { padding: 10px 0; border-bottom: 1px solid #d2d2d7; line-height: 1.5; }
+.ac-gf-shop a { color: #06c; }
+.ac-gf-shop a:hover { text-decoration: underline; }
+.ac-gf-directory { display: grid; grid-template-columns: repeat(5, 1fr); gap: 20px; padding: 20px 0; }
+.ac-gf-column h3 { font-size: 12px; font-weight: 600; color: #1d1d1f; margin-bottom: 8px; margin-top: 20px; }
+.ac-gf-column h3:first-child { margin-top: 0; }
+.ac-gf-column ul { list-style: none; margin-bottom: 20px; }
+.ac-gf-column li { margin-bottom: 6px; }
+.ac-gf-column a { color: #424245; }
+.ac-gf-column a:hover { color: #1d1d1f; text-decoration: underline; }
+.ac-gf-footer { padding: 16px 0; border-top: 1px solid #d2d2d7; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+.ac-gf-footer-legal { display: flex; gap: 20px; }
+.ac-gf-footer-legal a { color: #424245; }
+.ac-gf-footer-legal a:hover { color: #1d1d1f; text-decoration: underline; }
+.ac-gf-footer-locale { color: #424245; }
+.footnote-legal { padding: 12px 0; border-bottom: 1px solid #d2d2d7; font-size: 12px; color: #6e6e73; line-height: 1.5; }
+.footnote-legal p { margin-bottom: 6px; }
+.footnote-legal a { color: #424245; }
+.footnote-legal a:hover { color: #1d1d1f; text-decoration: underline; }
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1068px) {
+  :root { --hero-content-height: 570px; --promo-content-height: 490px; }
+  .section-hero .tile-headline { font-size: 48px; }
+  .section-hero .tile-subhead { font-size: 24px; }
+  .media-gallery-headline { font-size: 48px; }
+}
+@media (max-width: 833px) {
+  :root { --globalnav-height: 48px; }
+  .globalnav-list { justify-content: flex-start; overflow-x: auto; }
+  .globalnav-item a { font-size: 11px; padding: 0 8px; }
+}
+@media (max-width: 734px) {
+  :root { --hero-content-height: 500px; --promo-content-height: 500px; }
+  .section-hero .tile-headline { font-size: 36px; }
+  .section-hero .tile-subhead { font-size: 20px; }
+  .media-gallery-headline { font-size: 36px; }
+  .media-gallery-item { flex: 0 0 260px; }
+  .ac-gf-directory { grid-template-columns: repeat(2, 1fr); }
+  .ac-gf-footer { flex-direction: column; text-align: center; }
+  .ac-gf-footer-legal { flex-wrap: wrap; justify-content: center; }
+}
+</style>
+</head>
+<body>
+<h1 class="visuallyhidden">Apple</h1>
+
+<!-- ====== NAV ====== -->
+<div id="globalheader">
+  <nav id="globalnav" aria-label="Global">
+    <div class="globalnav-content">
+      <ul class="globalnav-list" role="none">
+        <li class="globalnav-item" role="none"><a class="globalnav-link globalnav-link-apple" href="/" aria-label="Apple">
+          <svg height="44" viewBox="0 0 14 44" width="14"><path d="m13.0729 17.6825a3.61 3.61 0 0 0 -1.7248 3.0365 3.5132 3.5132 0 0 0 2.1379 3.2223 8.394 8.394 0 0 1 -1.0948 2.2618c-.6816.9812-1.3943 1.9623-2.4787 1.9623s-1.3633-.63-2.613-.63c-1.2187 0-1.6525.6507-2.644.6507s-1.6834-.9089-2.4787-2.0243a9.7842 9.7842 0 0 1 -1.6628-5.2776c0-3.0984 2.014-4.7405 3.9969-4.7405 1.0535 0 1.9314.6919 2.5924.6919.63 0 1.6112-.7333 2.8092-.7333a3.7579 3.7579 0 0 1 3.1604 1.5802zm-3.7284-2.8918a3.5615 3.5615 0 0 0 .8469-2.22 1.5353 1.5353 0 0 0 -.031-.32 3.5686 3.5686 0 0 0 -2.3445 1.2084 3.4629 3.4629 0 0 0 -.8779 2.1585 1.419 1.419 0 0 0 .031.2892 1.19 1.19 0 0 0 .2169.0207 3.0935 3.0935 0 0 0 2.1586-1.1368z" fill="white"/></svg></a></li>
+        <li class="globalnav-item" role="none"><a class="globalnav-link" href="/us/shop/goto/store">Store</a></li>
+        <li class="globalnav-item" role="none"><a class="globalnav-link" href="/mac/">Mac</a></li>
+        <li class="globalnav-item" role="none"><a class="globalnav-link" href="/ipad/">iPad</a></li>
+        <li class="globalnav-item" role="none"><a class="globalnav-link" href="/iphone/">iPhone</a></li>
+        <li class="globalnav-item" role="none"><a class="globalnav-link" href="/watch/">Watch</a></li>
+        <li class="globalnav-item" role="none"><a class="globalnav-link" href="/apple-vision-pro/">Vision</a></li>
+        <li class="globalnav-item" role="none"><a class="globalnav-link" href="/airpods/">AirPods</a></li>
+        <li class="globalnav-item" role="none"><a class="globalnav-link" href="/tv-home/">TV &amp; Home</a></li>
+        <li class="globalnav-item" role="none"><a class="globalnav-link" href="/entertainment/">Entertainment</a></li>
+        <li class="globalnav-item" role="none"><a class="globalnav-link" href="/us/shop/goto/buy_accessories">Accessories</a></li>
+        <li class="globalnav-item" role="none"><a class="globalnav-link" href="https://support.apple.com">Support</a></li>
+        <li class="globalnav-item" role="none"><a class="globalnav-link globalnav-link-search" href="/us/search" aria-label="Search apple.com">
+          <svg xmlns="http://www.w3.org/2000/svg" width="15" height="44" viewBox="0 0 15 44"><path d="M14.298,27.202l-3.87-3.87c0.701-0.929,1.122-2.081,1.122-3.332c0-3.06-2.489-5.55-5.55-5.55c-3.06,0-5.55,2.49-5.55,5.55 c0,3.061,2.49,5.55,5.55,5.55c1.251,0,2.403-0.421,3.332-1.122l3.87,3.87c0.151,0.151,0.35,0.228,0.548,0.228 s0.396-0.076,0.548-0.228C14.601,27.995,14.601,27.505,14.298,27.202z M1.55,20c0-2.454,1.997-4.45,4.45-4.45 c2.454,0,4.45,1.997,4.45,4.45S8.454,24.45,6,24.45C3.546,24.45,1.55,22.454,1.55,20z" fill="white"/></svg></a></li>
+      </ul>
+    </div>
+  </nav>
+</div>
+
+<main class="main" role="main">
+
+<!-- ====== HERO SECTION ====== -->
+<section class="section section-hero" data-analytics-region="hero">
+
+  <div class="tile-wrapper" data-tile-id="macbook-air-m5">
+    <a class="tile-link" href="/macbook-air/" tabindex="-1" aria-hidden="true"></a>
+    <div class="tile-content">
+      <div class="tile-copy-wrapper">
+        <h2 class="tile-headline">MacBook Air</h2>
+        <p class="tile-subhead">Now supercharged by M5.</p>
+      </div>
+      <div class="tile-ctas">
+        <a class="button" href="/macbook-air/">Learn more</a>
+        <a class="button button-secondary" href="/us/shop/goto/buy_mac/macbook_air">Buy</a>
+      </div>
+    </div>
+    <div class="tile-image-wrapper">
+      <picture>
+        <source srcset="https://www.apple.com/v/home/images/macbook-air-m5/a/hero_macbook_air_m5__eb1idggd120y_small_2x.jpg 2x, https://www.apple.com/v/home/images/macbook-air-m5/a/hero_macbook_air_m5__eb1idggd120y_small.jpg 1x" media="(max-width:734px)" />
+        <source srcset="https://www.apple.com/v/home/images/macbook-air-m5/a/hero_macbook_air_m5__eb1idggd120y_medium_2x.jpg 2x, https://www.apple.com/v/home/images/macbook-air-m5/a/hero_macbook_air_m5__eb1idggd120y_medium.jpg 1x" media="(max-width:1068px)" />
+        <img src="https://www.apple.com/v/home/images/macbook-air-m5/a/hero_macbook_air_m5__eb1idggd120y_large.jpg" alt="MacBook Air" />
+      </picture>
+    </div>
+  </div>
+
+  <div class="tile-wrapper" data-tile-id="iphone-17">
+    <a class="tile-link" href="/iphone-17/" tabindex="-1" aria-hidden="true"></a>
+    <div class="tile-content">
+      <div class="tile-copy-wrapper">
+        <h2 class="tile-headline">iPhone 17</h2>
+        <p class="tile-subhead">Magichromatic.</p>
+      </div>
+      <div class="tile-ctas">
+        <a class="button" href="/iphone-17/">Learn more</a>
+        <a class="button button-secondary" href="/us/shop/goto/buy_iphone/iphone_17">Buy</a>
+      </div>
+    </div>
+    <div class="tile-image-wrapper">
+      <picture>
+        <source srcset="https://www.apple.com/v/home/images/iphone-17/a/hero_iphone_17__ekga3xh1n5aq_small_2x.jpg 2x, https://www.apple.com/v/home/images/iphone-17/a/hero_iphone_17__ekga3xh1n5aq_small.jpg 1x" media="(max-width:734px)" />
+        <source srcset="https://www.apple.com/v/home/images/iphone-17/a/hero_iphone_17__ekga3xh1n5aq_medium_2x.jpg 2x, https://www.apple.com/v/home/images/iphone-17/a/hero_iphone_17__ekga3xh1n5aq_medium.jpg 1x" media="(max-width:1068px)" />
+        <img src="https://www.apple.com/v/home/images/iphone-17/a/hero_iphone_17__ekga3xh1n5aq_large.jpg" alt="iPhone 17" />
+      </picture>
+    </div>
+  </div>
+
+  <div class="tile-wrapper theme-dark" data-tile-id="iphone-17-pro">
+    <a class="tile-link" href="/iphone-17-pro/" tabindex="-1" aria-hidden="true"></a>
+    <div class="tile-content">
+      <div class="tile-copy-wrapper">
+        <h2 class="tile-headline">iPhone 17 Pro</h2>
+        <p class="tile-subhead">All out Pro.</p>
+      </div>
+      <div class="tile-ctas">
+        <a class="button" href="/iphone-17-pro/">Learn more</a>
+        <a class="button button-secondary" href="/us/shop/goto/buy_iphone/iphone_17_pro">Buy</a>
+      </div>
+    </div>
+    <div class="tile-image-wrapper">
+      <picture>
+        <source srcset="https://www.apple.com/v/home/images/iphone-17-pro/a/hero_iphone_17_pro__dbaaq3mt8u2q_small_2x.jpg 2x, https://www.apple.com/v/home/images/iphone-17-pro/a/hero_iphone_17_pro__dbaaq3mt8u2q_small.jpg 1x" media="(max-width:734px)" />
+        <source srcset="https://www.apple.com/v/home/images/iphone-17-pro/a/hero_iphone_17_pro__dbaaq3mt8u2q_medium_2x.jpg 2x, https://www.apple.com/v/home/images/iphone-17-pro/a/hero_iphone_17_pro__dbaaq3mt8u2q_medium.jpg 1x" media="(max-width:1068px)" />
+        <img src="https://www.apple.com/v/home/images/iphone-17-pro/a/hero_iphone_17_pro__dbaaq3mt8u2q_large.jpg" alt="iPhone 17 Pro" />
+      </picture>
+    </div>
+  </div>
+
+</section>
+
+<!-- ====== PROMO SECTION ====== -->
+<section class="section section-promo" data-analytics-region="promo">
+
+  <div class="tile-wrapper" data-tile-id="ipad-air-m4">
+    <a class="tile-link" href="/ipad-air/" tabindex="-1" aria-hidden="true"></a>
+    <div class="tile-content">
+      <div class="tile-copy-wrapper">
+        <h3 class="tile-headline logo-image">
+          <picture>
+            <source srcset="https://www.apple.com/v/home/images/logos/ipad-air-m4/a/promo_logo_ipad_air__dqdj4ni03quu_small_2x.png 2x, https://www.apple.com/v/home/images/logos/ipad-air-m4/a/promo_logo_ipad_air__dqdj4ni03quu_small.png 1x" media="(max-width:734px)" />
+            <source srcset="https://www.apple.com/v/home/images/logos/ipad-air-m4/a/promo_logo_ipad_air__dqdj4ni03quu_medium_2x.png 2x, https://www.apple.com/v/home/images/logos/ipad-air-m4/a/promo_logo_ipad_air__dqdj4ni03quu_medium.png 1x" media="(max-width:1068px)" />
+            <img src="https://www.apple.com/v/home/images/logos/ipad-air-m4/a/promo_logo_ipad_air__dqdj4ni03quu_large.png" alt="" />
+          </picture>
+          <span class="visuallyhidden">iPad Air</span>
+        </h3>
+        <p class="tile-subhead">Now supercharged by M4.</p>
+      </div>
+      <div class="tile-ctas">
+        <a class="button" href="/ipad-air/">Learn more</a>
+        <a class="button button-secondary" href="/us/shop/goto/buy_ipad/ipad_air">Buy</a>
+      </div>
+    </div>
+    <div class="tile-image-wrapper">
+      <picture>
+        <source srcset="https://www.apple.com/v/home/images/ipad-air-m4/a/promo_ipad_air_m4__bgcv7t286k8y_small_2x.jpg 2x, https://www.apple.com/v/home/images/ipad-air-m4/a/promo_ipad_air_m4__bgcv7t286k8y_small.jpg 1x" media="(max-width:734px)" />
+        <source srcset="https://www.apple.com/v/home/images/ipad-air-m4/a/promo_ipad_air_m4__bgcv7t286k8y_medium_2x.jpg 2x, https://www.apple.com/v/home/images/ipad-air-m4/a/promo_ipad_air_m4__bgcv7t286k8y_medium.jpg 1x" media="(max-width:1068px)" />
+        <img src="https://www.apple.com/v/home/images/ipad-air-m4/a/promo_ipad_air_m4__bgcv7t286k8y_large.jpg" alt="iPad Air" />
+      </picture>
+    </div>
+  </div>
+
+  <div class="tile-wrapper theme-dark" data-tile-id="macbook-pro">
+    <a class="tile-link" href="/macbook-pro/" tabindex="-1" aria-hidden="true"></a>
+    <div class="tile-content">
+      <div class="tile-copy-wrapper">
+        <h3 class="tile-headline">MacBook Pro</h3>
+        <p class="tile-subhead">Now with M5, M5 Pro, and M5 Max.</p>
+      </div>
+      <div class="tile-ctas">
+        <a class="button" href="/macbook-pro/">Learn more</a>
+        <a class="button button-secondary" href="/us/shop/goto/buy_mac/macbook_pro">Buy</a>
+      </div>
+    </div>
+    <div class="tile-image-wrapper">
+      <picture>
+        <source srcset="https://www.apple.com/v/home/images/macbook-pro/a/promo_macbook_pro__c9td9w1mc8ia_small_2x.jpg 2x, https://www.apple.com/v/home/images/macbook-pro/a/promo_macbook_pro__c9td9w1mc8ia_small.jpg 1x" media="(max-width:734px)" />
+        <source srcset="https://www.apple.com/v/home/images/macbook-pro/a/promo_macbook_pro__c9td9w1mc8ia_medium_2x.jpg 2x, https://www.apple.com/v/home/images/macbook-pro/a/promo_macbook_pro__c9td9w1mc8ia_medium.jpg 1x" media="(max-width:1068px)" />
+        <img src="https://www.apple.com/v/home/images/macbook-pro/a/promo_macbook_pro__c9td9w1mc8ia_large.jpg" alt="MacBook Pro" />
+      </picture>
+    </div>
+  </div>
+
+  <div class="tile-wrapper theme-dark" data-tile-id="airpods-pro-3-wc">
+    <a class="tile-link" href="/airpods-pro/" tabindex="-1" aria-hidden="true"></a>
+    <div class="tile-content content-bottom">
+      <div class="tile-copy-wrapper">
+        <h3 class="tile-headline">AirPods Pro 3</h3>
+        <p class="tile-subhead">The world's best in-ear Active Noise Cancellation.</p>
+      </div>
+      <div class="tile-ctas">
+        <a class="button button-neutral" href="/airpods-pro/">Learn more</a>
+        <a class="button button-secondary-neutral button-blur" href="/us/shop/goto/buy_airpods/airpods_pro_3">Buy</a>
+      </div>
+    </div>
+    <div class="tile-image-wrapper">
+      <picture>
+        <source srcset="https://www.apple.com/v/home/images/airpods-pro-3/a/promo_airpods_pro_3_wc__dtqp7mcsx0a6_small_2x.jpg 2x, https://www.apple.com/v/home/images/airpods-pro-3/a/promo_airpods_pro_3_wc__dtqp7mcsx0a6_small.jpg 1x" media="(max-width:734px)" />
+        <source srcset="https://www.apple.com/v/home/images/airpods-pro-3/a/promo_airpods_pro_3_wc__dtqp7mcsx0a6_medium_2x.jpg 2x, https://www.apple.com/v/home/images/airpods-pro-3/a/promo_airpods_pro_3_wc__dtqp7mcsx0a6_medium.jpg 1x" media="(max-width:1068px)" />
+        <img src="https://www.apple.com/v/home/images/airpods-pro-3/a/promo_airpods_pro_3_wc__dtqp7mcsx0a6_large.jpg" alt="AirPods Pro 3" />
+      </picture>
+    </div>
+  </div>
+
+  <div class="tile-wrapper" data-tile-id="apple-watch-series-11">
+    <a class="tile-link" href="/apple-watch-series-11/" tabindex="-1" aria-hidden="true"></a>
+    <div class="tile-content">
+      <div class="tile-copy-wrapper">
+        <h3 class="tile-headline logo-image">
+          <picture>
+            <source srcset="https://www.apple.com/v/home/images/logos/apple-watch-series-11/a/promo_logo_apple_watch_series_11__5r9c4l119tuy_small_2x.png 2x, https://www.apple.com/v/home/images/logos/apple-watch-series-11/a/promo_logo_apple_watch_series_11__5r9c4l119tuy_small.png 1x" media="(max-width:734px)" />
+            <source srcset="https://www.apple.com/v/home/images/logos/apple-watch-series-11/a/promo_logo_apple_watch_series_11__5r9c4l119tuy_medium_2x.png 2x, https://www.apple.com/v/home/images/logos/apple-watch-series-11/a/promo_logo_apple_watch_series_11__5r9c4l119tuy_medium.png 1x" media="(max-width:1068px)" />
+            <img src="https://www.apple.com/v/home/images/logos/apple-watch-series-11/a/promo_logo_apple_watch_series_11__5r9c4l119tuy_large.png" alt="" />
+          </picture>
+          <span class="visuallyhidden">Apple Watch Series 11</span>
+        </h3>
+        <p class="tile-subhead">The ultimate way to watch your health.</p>
+      </div>
+      <div class="tile-ctas">
+        <a class="button" href="/apple-watch-series-11/">Learn more</a>
+        <a class="button button-secondary" href="/us/shop/goto/buy_watch/apple_watch_series_11">Buy</a>
+      </div>
+    </div>
+    <div class="tile-image-wrapper">
+      <picture>
+        <source srcset="https://www.apple.com/v/home/images/apple-watch-series-11/a/promo_apple_watch_series_11__gnlwqxe1jlu2_small_2x.jpg 2x, https://www.apple.com/v/home/images/apple-watch-series-11/a/promo_apple_watch_series_11__gnlwqxe1jlu2_small.jpg 1x" media="(max-width:734px)" />
+        <source srcset="https://www.apple.com/v/home/images/apple-watch-series-11/a/promo_apple_watch_series_11__gnlwqxe1jlu2_medium_2x.jpg 2x, https://www.apple.com/v/home/images/apple-watch-series-11/a/promo_apple_watch_series_11__gnlwqxe1jlu2_medium.jpg 1x" media="(max-width:1068px)" />
+        <img src="https://www.apple.com/v/home/images/apple-watch-series-11/a/promo_apple_watch_series_11__gnlwqxe1jlu2_large.jpg" alt="Apple Watch Series 11" />
+      </picture>
+    </div>
+  </div>
+
+  <div class="tile-wrapper" data-tile-id="iphone-tradein">
+    <a class="tile-link" href="/us/shop/goto/trade_in" tabindex="-1" aria-hidden="true"></a>
+    <div class="tile-content">
+      <div class="tile-copy-wrapper">
+        <h3 class="tile-headline logo-image">
+          <picture>
+            <source srcset="https://www.apple.com/v/home/images/logos/iphone-tradein/a/promo_logo_iphone_tradein__bb7assu7ubo2_small_2x.png 2x, https://www.apple.com/v/home/images/logos/iphone-tradein/a/promo_logo_iphone_tradein__bb7assu7ubo2_small.png 1x" media="(max-width:734px)" />
+            <source srcset="https://www.apple.com/v/home/images/logos/iphone-tradein/a/promo_logo_iphone_tradein__bb7assu7ubo2_medium_2x.png 2x, https://www.apple.com/v/home/images/logos/iphone-tradein/a/promo_logo_iphone_tradein__bb7assu7ubo2_medium.png 1x" media="(max-width:1068px)" />
+            <img src="https://www.apple.com/v/home/images/logos/iphone-tradein/a/promo_logo_iphone_tradein__bb7assu7ubo2_large.png" alt="" />
+          </picture>
+          <span class="visuallyhidden">Apple Trade In</span>
+        </h3>
+        <p class="tile-subhead">Get up to $195–$695 in credit when you trade in iPhone 13 or higher.<sup class="footnote">1</sup></p>
+      </div>
+      <div class="tile-ctas">
+        <a class="button" href="/us/shop/goto/trade_in">Get your estimate</a>
+      </div>
+    </div>
+    <div class="tile-image-wrapper">
+      <picture>
+        <source srcset="https://www.apple.com/v/home/images/iphone-tradein/a/promo_iphone_tradein__e4hrjxmgmf0i_small_2x.jpg 2x, https://www.apple.com/v/home/images/iphone-tradein/a/promo_iphone_tradein__e4hrjxmgmf0i_small.jpg 1x" media="(max-width:734px)" />
+        <source srcset="https://www.apple.com/v/home/images/iphone-tradein/a/promo_iphone_tradein__e4hrjxmgmf0i_medium_2x.jpg 2x, https://www.apple.com/v/home/images/iphone-tradein/a/promo_iphone_tradein__e4hrjxmgmf0i_medium.jpg 1x" media="(max-width:1068px)" />
+        <img src="https://www.apple.com/v/home/images/iphone-tradein/a/promo_iphone_tradein__e4hrjxmgmf0i_large.jpg" alt="Apple Trade In" />
+      </picture>
+    </div>
+  </div>
+
+  <div class="tile-wrapper" data-tile-id="apple-card">
+    <a class="tile-link" href="/apple-card/" tabindex="-1" aria-hidden="true"></a>
+    <div class="tile-content">
+      <div class="tile-copy-wrapper">
+        <h3 class="tile-headline logo-image">
+          <picture>
+            <source srcset="https://www.apple.com/v/home/images/logos/apple-card/a/promo_logo_apple_card__28vxrcexz0ia_small_2x.png 2x, https://www.apple.com/v/home/images/logos/apple-card/a/promo_logo_apple_card__28vxrcexz0ia_small.png 1x" media="(max-width:734px)" />
+            <source srcset="https://www.apple.com/v/home/images/logos/apple-card/a/promo_logo_apple_card__28vxrcexz0ia_medium_2x.png 2x, https://www.apple.com/v/home/images/logos/apple-card/a/promo_logo_apple_card__28vxrcexz0ia_medium.png 1x" media="(max-width:1068px)" />
+            <img src="https://www.apple.com/v/home/images/logos/apple-card/a/promo_logo_apple_card__28vxrcexz0ia_large.png" alt="" />
+          </picture>
+          <span class="visuallyhidden">Apple Card</span>
+        </h3>
+        <p class="tile-subhead">Get up to 3% DailyCash back with every purchase.</p>
+      </div>
+      <div class="tile-ctas">
+        <a class="button" href="/apple-card/">Learn more</a>
+        <a class="button button-secondary" href="https://card.apple.com/">Apply now</a>
+      </div>
+    </div>
+    <div class="tile-image-wrapper">
+      <picture>
+        <source srcset="https://www.apple.com/v/home/images/apple-card/a/promo_apple_card__d8xz4kd4evwy_small_2x.jpg 2x, https://www.apple.com/v/home/images/apple-card/a/promo_apple_card__d8xz4kd4evwy_small.jpg 1x" media="(max-width:734px)" />
+        <source srcset="https://www.apple.com/v/home/images/apple-card/a/promo_apple_card__d8xz4kd4evwy_medium_2x.jpg 2x, https://www.apple.com/v/home/images/apple-card/a/promo_apple_card__d8xz4kd4evwy_medium.jpg 1x" media="(max-width:1068px)" />
+        <img src="https://www.apple.com/v/home/images/apple-card/a/promo_apple_card__d8xz4kd4evwy_large.jpg" alt="Apple Card" />
+      </picture>
+    </div>
+  </div>
+
+</section>
+
+<!-- ====== ENDLESS ENTERTAINMENT ====== -->
+<section class="section-endless-entertainment-gallery" data-analytics-region="endless-entertainment-gallery">
+  <div class="endless-entertainment">
+    <div class="media-gallery-headline-container">
+      <h2 class="media-gallery-headline">Endless entertainment.</h2>
+    </div>
+  </div>
+
+  <div id="tv-media-gallery" class="tv-media-gallery">
+    <ul class="media-gallery-item-container" role="list">
+      <li class="media-gallery-item theme-dark" role="tabpanel">
+        <a class="media-gallery-wrapper-link" href="https://tv.apple.com/us/show/cape-fear/umc.cmc.377zdzwefgtzkvykexeca9qrc">
+          <div class="media-gallery-bg-wrapper">
+            <img src="https://is1-ssl.mzstatic.com/image/thumb/qkaEsaFl5id_Gx38S0IVLw/1250x668sr.jpg" alt="">
+          </div>
+          <div class="media-gallery-contents">
+            <div class="media-gallery-top-content">
+              <div class="tv-gallery-atvplus-logo"><img src="https://www.apple.com/v/home/cj/images/tv-gallery/logo_hero_light__d7t8cya4x26a_small.png" alt="Apple TV+"></div>
+              <div class="tv-gallery-media-logo"><img src="https://is1-ssl.mzstatic.com/image/thumb/w-hRWVBPfcq3HixQ-3yZiw/220x54.png" alt="Cape Fear"></div>
+            </div>
+            <div class="media-gallery-bottom-content">
+              <div class="button button-neutral media-gallery-button">Stream now</div>
+              <p class="media-gallery-longnote"><span class="media-gallery-genre">Thriller</span>Fear takes hold.</p>
+            </div>
+          </div>
+        </a>
+      </li>
+      <li class="media-gallery-item theme-dark" role="tabpanel">
+        <a class="media-gallery-wrapper-link" href="https://tv.apple.com/us/show/widows-bay/umc.cmc.1zzly0vah46bnvnwf0qkrjhh2">
+          <div class="media-gallery-bg-wrapper">
+            <img src="https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/78/97/14/7897142a-b8df-f071-fddb-c9bfcc5d8dbb/1081aa3d-8d1e-404a-87ca-7bb9642657c2.png/1250x668sr.jpg" alt="">
+          </div>
+          <div class="media-gallery-contents">
+            <div class="media-gallery-top-content">
+              <div class="tv-gallery-atvplus-logo"><img src="https://www.apple.com/v/home/cj/images/tv-gallery/logo_hero_light__d7t8cya4x26a_small.png" alt="Apple TV+"></div>
+              <div class="tv-gallery-media-logo"><img src="https://is1-ssl.mzstatic.com/image/thumb/vXNv4MQ8aLXIkWQTZxw-BQ/220x54.png" alt="Widow's Bay"></div>
+            </div>
+            <div class="media-gallery-bottom-content">
+              <div class="button button-neutral media-gallery-button">Stream now</div>
+              <p class="media-gallery-longnote"><span class="media-gallery-genre">Mystery</span>Welcome to the island, please enjoy your stay. Just don't ask too many questions.</p>
+            </div>
+          </div>
+        </a>
+      </li>
+      <li class="media-gallery-item theme-dark" role="tabpanel">
+        <a class="media-gallery-wrapper-link" href="https://tv.apple.com/us/room/formula-1/uts.room.formula-1">
+          <div class="media-gallery-bg-wrapper">
+            <img src="https://is1-ssl.mzstatic.com/image/thumb/Features/v4/11/cd/47/11cd47ca-af61-71a8-6b02-4a0af9d55077/a54b4338-9340-422f-b5c6-1420bf850b01.png/1250x668sr.jpg" alt="">
+          </div>
+          <div class="media-gallery-contents">
+            <div class="media-gallery-top-content">
+              <div class="tv-gallery-media-logo"><img src="https://is1-ssl.mzstatic.com/image/thumb/Features221/v4/f0/ac/1e/f0ac1e58-0027-49d0-378e-68470edfb0ec/3b7d6fac-0061-401c-9716-742245053fd0.png/220x54.png" alt="Formula 1"></div>
+            </div>
+            <div class="media-gallery-bottom-content">
+              <div class="button button-neutral media-gallery-button">F1 on Apple TV</div>
+              <p class="media-gallery-longnote">Every Grand Prix, live and on demand — all in one place, all year long.</p>
+            </div>
+          </div>
+        </a>
+      </li>
+      <li class="media-gallery-item theme-dark" role="tabpanel">
+        <a class="media-gallery-wrapper-link" href="https://tv.apple.com/us/show/sugar/umc.cmc.4r6q7tdquewehwvb3rzl0k3dt">
+          <div class="media-gallery-bg-wrapper">
+            <img src="https://is1-ssl.mzstatic.com/image/thumb/Hm4A4O3VorNjFFadQnyhcA/1250x668sr.jpg" alt="">
+          </div>
+          <div class="media-gallery-contents">
+            <div class="media-gallery-top-content">
+              <div class="tv-gallery-atvplus-logo"><img src="https://www.apple.com/v/home/cj/images/tv-gallery/logo_hero_light__d7t8cya4x26a_small.png" alt="Apple TV+"></div>
+              <div class="tv-gallery-media-logo"><img src="https://is1-ssl.mzstatic.com/image/thumb/Ens6pYdEw8o7VjRZrd--Ng/220x54.png" alt="Sugar"></div>
+            </div>
+            <div class="media-gallery-bottom-content">
+              <div class="button button-neutral media-gallery-button">Stream now</div>
+              <p class="media-gallery-longnote"><span class="media-gallery-genre">Mystery</span>New season.</p>
+            </div>
+          </div>
+        </a>
+      </li>
+      <li class="media-gallery-item theme-dark" role="tabpanel">
+        <a class="media-gallery-wrapper-link" href="https://tv.apple.com/us/room/mls/uts.room.mls">
+          <div class="media-gallery-bg-wrapper">
+            <img src="https://is1-ssl.mzstatic.com/image/thumb/Features/v4/78/57/f6/7857f6ec-a4ed-87dc-dea9-a6ed02888722/ebd59c17-8e95-49b1-aec0-44aec57388ee.png/1250x668sr.jpg" alt="">
+          </div>
+          <div class="media-gallery-contents">
+            <div class="media-gallery-top-content">
+              <div class="tv-gallery-media-logo"><img src="https://is1-ssl.mzstatic.com/image/thumb/Kc1Xx3Z1QBOuXe1EHDu4TA/220x54.png" alt="MLS"></div>
+            </div>
+            <div class="media-gallery-bottom-content">
+              <div class="button button-neutral media-gallery-button">MLS on AppleTV</div>
+              <p class="media-gallery-longnote">Watch every club, every match, live — all season long.</p>
+            </div>
+          </div>
+        </a>
+      </li>
+      <li class="media-gallery-item theme-dark" role="tabpanel">
+        <a class="media-gallery-wrapper-link" href="https://tv.apple.com/us/show/your-friends-and-neighbors/umc.cmc.3hvnz2a3p3ghwteh5g6lx09c">
+          <div class="media-gallery-bg-wrapper">
+            <img src="https://is1-ssl.mzstatic.com/image/thumb/pa_Dd2CLL-BlWQRqIurClw/1250x668sr.jpg" alt="">
+          </div>
+          <div class="media-gallery-contents">
+            <div class="media-gallery-top-content">
+              <div class="tv-gallery-atvplus-logo"><img src="https://www.apple.com/v/home/cj/images/tv-gallery/logo_hero_light__d7t8cya4x26a_small.png" alt="Apple TV+"></div>
+              <div class="tv-gallery-media-logo"><img src="https://is1-ssl.mzstatic.com/image/thumb/J7bMKs9REENSizTYepOTeg/220x54.png" alt="Your Friends &amp; Neighbors"></div>
+            </div>
+            <div class="media-gallery-bottom-content">
+              <div class="button button-neutral media-gallery-button">Stream now</div>
+              <p class="media-gallery-longnote"><span class="media-gallery-genre">Drama</span>Is it a crime to want more?</p>
+            </div>
+          </div>
+        </a>
+      </li>
+      <li class="media-gallery-item theme-dark" role="tabpanel">
+        <a class="media-gallery-wrapper-link" href="https://tv.apple.com/us/room/friday-night-baseball/uts.room.friday-night-baseball">
+          <div class="media-gallery-bg-wrapper">
+            <img src="https://is1-ssl.mzstatic.com/image/thumb/Features/v4/33/9e/cf/339ecfe7-f515-8594-2e48-d991803409ea/5a944fdc-acd7-47a8-89e7-274d84cf4276.png/1250x668sr.jpg" alt="">
+          </div>
+          <div class="media-gallery-contents">
+            <div class="media-gallery-top-content">
+              <div class="tv-gallery-media-logo"><img src="https://is1-ssl.mzstatic.com/image/thumb/Features211/v4/6f/41/7c/6f417c01-dbf7-6cdc-df62-f014aa88a673/e452926f-7b52-4c05-a07f-8e4939b1bf6b.png/220x54.png" alt="Friday Night Baseball"></div>
+            </div>
+            <div class="media-gallery-bottom-content">
+              <div class="button button-neutral media-gallery-button">See the schedule</div>
+              <p class="media-gallery-longnote">Live MLB games, every Friday.</p>
+            </div>
+          </div>
+        </a>
+      </li>
+      <li class="media-gallery-item theme-dark" role="tabpanel">
+        <a class="media-gallery-wrapper-link" href="https://tv.apple.com/us/show/maximum-pleasure-guaranteed/umc.cmc.6r9z3s3h7v3k1t2w4x5y6z7a8b">
+          <div class="media-gallery-bg-wrapper">
+            <img src="https://is1-ssl.mzstatic.com/image/thumb/X6v_Cbb571UaAbZnIJvClw/1250x668sr.jpg" alt="">
+          </div>
+          <div class="media-gallery-contents">
+            <div class="media-gallery-top-content">
+              <div class="tv-gallery-atvplus-logo"><img src="https://www.apple.com/v/home/cj/images/tv-gallery/logo_hero_light__d7t8cya4x26a_small.png" alt="Apple TV+"></div>
+              <div class="tv-gallery-media-logo"><img src="https://is1-ssl.mzstatic.com/image/thumb/OgnpCsm4bVHdGZyFiwuHXQ/220x54.png" alt="Maximum Pleasure Guaranteed"></div>
+            </div>
+            <div class="media-gallery-bottom-content">
+              <div class="button button-neutral media-gallery-button">Stream now</div>
+              <p class="media-gallery-longnote"><span class="media-gallery-genre">Thriller</span>A soccer mom falls down a rabbit hole of blackmail and murder.</p>
+            </div>
+          </div>
+        </a>
+      </li>
+      <li class="media-gallery-item theme-dark" role="tabpanel">
+        <a class="media-gallery-wrapper-link" href="https://tv.apple.com/us/show/margos-got-money-troubles/umc.cmc.5q8p2r1s4t6u7v8w9x0y1z2a3b">
+          <div class="media-gallery-bg-wrapper">
+            <img src="https://is1-ssl.mzstatic.com/image/thumb/Hj0w3h6_8b-NM4nnDwjfzQ/1250x668sr.jpg" alt="">
+          </div>
+          <div class="media-gallery-contents">
+            <div class="media-gallery-top-content">
+              <div class="tv-gallery-atvplus-logo"><img src="https://www.apple.com/v/home/cj/images/tv-gallery/logo_hero_light__d7t8cya4x26a_small.png" alt="Apple TV+"></div>
+              <div class="tv-gallery-media-logo"><img src="https://is1-ssl.mzstatic.com/image/thumb/wY4kakhFPvD_8_pKkfu3AA/220x54.png" alt="Margo's Got Money Troubles"></div>
+            </div>
+            <div class="media-gallery-bottom-content">
+              <div class="button button-neutral media-gallery-button">Stream now</div>
+              <p class="media-gallery-longnote"><span class="media-gallery-genre">Comedy</span>Everyone's got a side hustle.</p>
+            </div>
+          </div>
+        </a>
+      </li>
+    </ul>
+  </div>
+
+  <div class="fam-media-gallery">
+    <ul class="media-gallery-item-container" role="list">
+      <li class="media-gallery-item" role="listitem">
+        <div class="fam-card">
+          <div class="brand-icon" style="background:#e94e4e;">FIT</div>
+          <h3>Apple Fitness+</h3>
+          <p>Programs</p>
+          <a class="fam-cta" href="#">Watch now &gt;</a>
+        </div>
+      </li>
+      <li class="media-gallery-item" role="listitem">
+        <div class="fam-card">
+          <div class="brand-icon" style="background:#fa5c4f;">MUS</div>
+          <h3>Apple Music</h3>
+          <p>Sabrina Carpenter: The Zane Lowe Interview</p>
+          <a class="fam-cta" href="#">Listen now &gt;</a>
+        </div>
+      </li>
+      <li class="media-gallery-item" role="listitem">
+        <div class="fam-card">
+          <div class="brand-icon" style="background:#00a8e1;">ARC</div>
+          <h3>Apple Arcade</h3>
+          <p>Hello Kitty Island Adventure</p>
+          <a class="fam-cta" href="#">Play now &gt;</a>
+        </div>
+      </li>
+      <li class="media-gallery-item" role="listitem">
+        <div class="fam-card">
+          <div class="brand-icon" style="background:#e94e4e;">FIT</div>
+          <h3>Apple Fitness+</h3>
+          <p>Treadmill with Scott</p>
+          <a class="fam-cta" href="#">Watch now &gt;</a>
+        </div>
+      </li>
+      <li class="media-gallery-item" role="listitem">
+        <div class="fam-card">
+          <div class="brand-icon" style="background:#fa5c4f;">MUS</div>
+          <h3>Apple Music</h3>
+          <p>A-List Pop</p>
+          <a class="fam-cta" href="#">Listen now &gt;</a>
+        </div>
+      </li>
+      <li class="media-gallery-item" role="listitem">
+        <div class="fam-card">
+          <div class="brand-icon" style="background:#00a8e1;">ARC</div>
+          <h3>Apple Arcade</h3>
+          <p>PowerWash Simulator</p>
+          <a class="fam-cta" href="#">Play now &gt;</a>
+        </div>
+      </li>
+      <li class="media-gallery-item" role="listitem">
+        <div class="fam-card">
+          <div class="brand-icon" style="background:#e94e4e;">FIT</div>
+          <h3>Apple Fitness+</h3>
+          <p>Travel-Friendly Workouts</p>
+          <a class="fam-cta" href="#">Watch now &gt;</a>
+        </div>
+      </li>
+      <li class="media-gallery-item" role="listitem">
+        <div class="fam-card">
+          <div class="brand-icon" style="background:#fa5c4f;">MUS</div>
+          <h3>Apple Music</h3>
+          <p>New Music Daily</p>
+          <a class="fam-cta" href="#">Listen now &gt;</a>
+        </div>
+      </li>
+      <li class="media-gallery-item" role="listitem">
+        <div class="fam-card">
+          <div class="brand-icon" style="background:#00a8e1;">ARC</div>
+          <h3>Apple Arcade</h3>
+          <p>Balatro+</p>
+          <a class="fam-cta" href="#">Play now &gt;</a>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<!-- ====== FOOTER ====== -->
+<footer id="ac-globalfooter">
+  <div class="ac-gf-content">
+    <div class="footnote-legal">
+      <p>1. Trade-in values will vary based on the condition, year, and configuration of your eligible trade-in device. Not all devices are eligible for credit. You must be at least the age of majority to be eligible to trade in for credit or for an Apple Gift Card. Trade-in value may be applied toward qualifying new device purchase, or added to an Apple Gift Card. Actual value awarded is based on receipt of a qualifying device matching the description provided when estimate was made. Sales tax may be assessed on full value of a new device purchase. In-store trade-in requires presentation of a valid photo ID (local law may require saving this information). Offer may not be available in all stores and may vary between in-store and online trade-in. Some stores may have additional requirements. Apple or its trade-in partners reserve the right to refuse, cancel, or limit quantity of any trade-in transaction for any reason. More details are available from Apple's trade-in partner for trade-in and recycling of eligible devices. Restrictions and limitations may apply.</p>
+      <p>To access and use all Apple Card features and products available only to Apple Card users, you must add Apple Card to Wallet on an iPhone or iPad that supports and has the latest version of iOS or iPadOS. Apple Card is subject to credit approval, available only for qualifying applicants in the United States, and issued by Goldman Sachs Bank USA, Salt Lake City Branch.</p>
+      <p>A subscription is required for Apple Arcade, Apple Fitness+, Apple Music, and Apple TV+.</p>
+    </div>
+    <div class="ac-gf-shop">
+      More ways to shop: <a href="#">Find an Apple Store</a> or <a href="#">other retailer</a> near you. Or call 1-800-MY-APPLE.
+    </div>
+    <div class="ac-gf-directory">
+      <div class="ac-gf-column">
+        <h3>Shop and Learn</h3>
+        <ul>
+          <li><a href="#">Store</a></li>
+          <li><a href="#">Mac</a></li>
+          <li><a href="#">iPad</a></li>
+          <li><a href="#">iPhone</a></li>
+          <li><a href="#">Watch</a></li>
+          <li><a href="#">Vision</a></li>
+          <li><a href="#">AirPods</a></li>
+          <li><a href="#">TV &amp; Home</a></li>
+          <li><a href="#">AirTag</a></li>
+          <li><a href="#">Accessories</a></li>
+          <li><a href="#">Gift Cards</a></li>
+        </ul>
+        <h3>Apple Wallet</h3>
+        <ul>
+          <li><a href="#">Wallet</a></li>
+          <li><a href="#">Apple Card</a></li>
+          <li><a href="#">Apple Pay</a></li>
+          <li><a href="#">Apple Cash</a></li>
+        </ul>
+      </div>
+      <div class="ac-gf-column">
+        <h3>Account</h3>
+        <ul>
+          <li><a href="#">Manage Your Apple Account</a></li>
+          <li><a href="#">Apple Store Account</a></li>
+          <li><a href="#">iCloud.com</a></li>
+        </ul>
+        <h3>Entertainment</h3>
+        <ul>
+          <li><a href="#">Apple One</a></li>
+          <li><a href="#">Apple TV+</a></li>
+          <li><a href="#">Apple Music</a></li>
+          <li><a href="#">Apple Arcade</a></li>
+          <li><a href="#">Apple Fitness+</a></li>
+          <li><a href="#">Apple News+</a></li>
+          <li><a href="#">Apple Podcasts</a></li>
+          <li><a href="#">Apple Books</a></li>
+          <li><a href="#">App Store</a></li>
+        </ul>
+      </div>
+      <div class="ac-gf-column">
+        <h3>Apple Store</h3>
+        <ul>
+          <li><a href="#">Find a Store</a></li>
+          <li><a href="#">Genius Bar</a></li>
+          <li><a href="#">Today at Apple</a></li>
+          <li><a href="#">Group Reservations</a></li>
+          <li><a href="#">Apple Camp</a></li>
+          <li><a href="#">Apple Store App</a></li>
+          <li><a href="#">Certified Refurbished</a></li>
+          <li><a href="#">Apple Trade In</a></li>
+          <li><a href="#">Financing</a></li>
+          <li><a href="#">Carrier Deals at Apple</a></li>
+          <li><a href="#">Order Status</a></li>
+          <li><a href="#">Shopping Help</a></li>
+        </ul>
+      </div>
+      <div class="ac-gf-column">
+        <h3>For Business</h3>
+        <ul>
+          <li><a href="#">Apple and Business</a></li>
+          <li><a href="#">Shop for Business</a></li>
+        </ul>
+        <h3>For Education</h3>
+        <ul>
+          <li><a href="#">Apple and Education</a></li>
+          <li><a href="#">Shop for K-12</a></li>
+          <li><a href="#">Shop for College</a></li>
+        </ul>
+        <h3>For Healthcare</h3>
+        <ul>
+          <li><a href="#">Apple and Healthcare</a></li>
+        </ul>
+        <h3>For Government</h3>
+        <ul>
+          <li><a href="#">Apple and Government</a></li>
+          <li><a href="#">Shop for Veterans and Military</a></li>
+          <li><a href="#">Shop for State and Local Employees</a></li>
+          <li><a href="#">Shop for Federal Employees</a></li>
+        </ul>
+      </div>
+      <div class="ac-gf-column">
+        <h3>Apple Values</h3>
+        <ul>
+          <li><a href="#">Accessibility</a></li>
+          <li><a href="#">Education</a></li>
+          <li><a href="#">Environment</a></li>
+          <li><a href="#">Inclusion and Diversity</a></li>
+          <li><a href="#">Privacy</a></li>
+          <li><a href="#">Racial Equity and Justice</a></li>
+          <li><a href="#">Supply Chain Innovation</a></li>
+        </ul>
+        <h3>About Apple</h3>
+        <ul>
+          <li><a href="#">Newsroom</a></li>
+          <li><a href="#">Apple Leadership</a></li>
+          <li><a href="#">Career Opportunities</a></li>
+          <li><a href="#">Investors</a></li>
+          <li><a href="#">Ethics &amp; Compliance</a></li>
+          <li><a href="#">Events</a></li>
+          <li><a href="#">Contact Apple</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ac-gf-footer">
+      <span>Copyright &copy; 2026 Apple Inc. All rights reserved.</span>
+      <div class="ac-gf-footer-legal">
+        <a href="#">Privacy Policy</a>
+        <a href="#">Terms of Use</a>
+        <a href="#">Sales and Refunds</a>
+        <a href="#">Legal</a>
+        <a href="#">Site Map</a>
+      </div>
+      <span class="ac-gf-footer-locale">United States</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
